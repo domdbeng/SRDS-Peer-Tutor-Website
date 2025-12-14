@@ -1,0 +1,170 @@
+{
+    "English": {
+        "CP": [
+            "English 9",
+            "English 10", 
+            "English 11",
+            "English 12"
+        ],
+        "Honors": [
+            "Honors English 9",
+            "Honors English 10", 
+            "Honors English 11",
+            "Honors English 12"
+        ],
+        "AP": [
+            "AP English Lit",
+            "AP English Language & Composition"
+        ]
+    },
+    "Math": {
+        "CP": [
+            "Algebra 1",
+            "Geometry",
+            "Algebra 2",
+            "Precalculus", 
+            "Statistics"
+        ],
+        "Honors": [
+            "Honors Algebra 1",
+            "Honors Geometry",
+            "Honors Algebra 2",
+            "Honors Precalculus", 
+            "Honors Statistics"
+        ], 
+        "AP": [
+            "AP Statistics", 
+            "AP Calculus AB",
+            "AP Calculus BC"
+        ],
+        "Other": [
+            "Multivariable Calculus and Linear Algebra",
+            "Financial Algebra"
+        ]
+    },
+    "Science": {
+        "CP": [
+            "Biology",
+            "Chemistry",
+            "Physics",
+            "Forensic Science",
+            "Applied Physics and Engineering",
+            "Computer Science I",
+            "Computer Science Principles"
+        ],
+        "Honors": [
+            "Environmental Science",
+            "Human Anatomy and Physiology",
+            "Artificial Intelligence",
+            "Natural Language Processing"
+        ],
+        "AP": [
+            "AP Biology",
+            "AP Chemistry",
+            "AP Physics C: Mechanics",
+            "AP Computer Science Principles",
+            "AP Computer Science A"
+        ],
+        "Other": [
+            "Professional Science: Introduction to the Research Process",
+            "Independent Research with Drosophila melanogaster",
+            "Astronomy and Space Science"
+        ]
+    },
+    "Social Sciences": {
+        "CP": [
+            "Foundations in World History: A Big History Approach",
+            "World History",
+            "United States History",
+            "Psychology",
+            "Philosophy and Ethics",
+            "Middle Eastern Studies",
+            "Business & Entrepreneurship",
+            "Business & Entrepreneurship II",
+            "Business & Entrepreneurship III",
+            "Business & Entrepreneurship IV"
+        ],
+        "Honors": [],
+        "AP": [
+            "AP Human Geography",
+            "AP United States History",
+            "AP World History",
+            "AP European History",
+            "AP Macroeconomics",
+            "AP Psychology"
+        ],
+        "Other": []
+    },
+    "World Languages": {
+        "CP": [
+            "French I",
+            "French II",
+            "French III",
+            "French IV",
+            "Spanish I",
+            "Spanish II",
+            "Spanish III",
+            "Spanish IV",
+            "Spanish Language and Culture (Spanish V)",
+            "Arabic Language and Culture I",
+            "Arabic Language and Culture II",
+            "Arabic Language and Culture III",
+            "Arabic Language and Culture IV",
+            "World Language and Culture Across the Curriculum"
+        ], 
+        "Honors": [
+            "French II Honors",
+            "French III Honors",
+            "French IV Honors",
+            "Spanish II Honors",
+            "Spanish III Honors",
+            "Spanish IV Honors"
+        ],
+        "AP": [
+            "AP French Language and Culture",
+            "AP Spanish Language",
+            "AP Spanish Literature"
+        ], 
+        "Other": [   
+        ]
+    },
+    "Visual Arts": {
+        "CP": [
+            "Studio Art (Introductory)",
+            "Art Major",
+            "Graphic Design I, Grades 9-12",
+            "Graphic Design II, Grades 9-12",
+            "Graphic Design III, Grades 10-12",
+            "Graphic Design IV",
+            "Digital Photography",
+            "Videography - Broadcast Journalism"
+        ],
+        "Honors": [
+            "Portfolio Art"
+        ],
+        "AP": [
+            "AP Photography",
+            "AP Videography",
+            "AP Videography Practicum"
+        ],
+        "Other": []
+    },
+    "Performing Arts": {
+        "CP": [
+            "Upper School Acting",
+            "Music Theory I",
+            "Music Theory II",
+            "Music Theory III",
+            "Upper School Band, Grades 9–12",
+            "Concert Choir, Grades 9–12",
+            "US Jazz Ensemble, Grades 9–12",
+            "US String Ensemble, Grades 9–12",
+            "Vocal Master Class, Grades 9-12"
+        ],
+        "Honors": [],
+        "AP": [
+            "AP Music Theory"
+        ],
+        "Other": []
+    }
+}

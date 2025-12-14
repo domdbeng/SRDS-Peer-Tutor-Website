@@ -1,0 +1,74 @@
+.role-selection {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.role-selection-container {
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+}
+
+.role-selection-container h1 {
+  font-size: 2rem;
+  font-weight: 300;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.role-selection-container > p {
+  color: #666;
+  margin-bottom: 3rem;
+  font-size: 0.95rem;
+}
+
+.role-carousel {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  padding: 2.5rem 2rem;
+  background-color: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.role-card:hover {
+  border-color: #333;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.role-card.selected {
+  border-color: #333;
+  background-color: #f9f9f9;
+}
+
+.role-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.role-card h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.role-card p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
